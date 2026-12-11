@@ -1,8 +1,9 @@
-"""One line for 2027: Bitcoin and AI agents, written for make.fun."""
+"""A 2027 forecast for Bitcoin and AI agents, in one line of my own."""
 
 LINE = (
-    "By 2027, AI agents will move 15% of daily Bitcoin volume "
-    "(70% chance), and humans will still argue about who clicked buy."
+    "In 2027, AI agents will settle one in five Bitcoin payments "
+    "(60% likely), while humans keep debating whether that counts as progress, "
+    "my call, not a guarantee, and I am keeping the receipt."
 )
 
 assert len(LINE) <= 200
