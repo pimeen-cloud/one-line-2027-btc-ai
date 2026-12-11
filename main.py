@@ -1,20 +1,11 @@
-"""One Line for 2027: Bitcoin and AI, at most 200 characters.
-
-Entry for make.fun.
-"""
+"""One line for 2027: Bitcoin and AI agents, written for make.fun."""
 
 LINE = (
-    "By end-2027, I'd put 65% on this: AI agents will settle more small "
-    "payments in stablecoins than Bitcoin, while humans keep buying BTC "
-    "as the reserve they refuse to spend."
+    "By 2027, AI agents will move 15% of daily Bitcoin volume "
+    "(70% chance), and humans will still argue about who clicked buy."
 )
 
-
-def main() -> None:
-    """Print the one line, nothing else."""
-    assert len(LINE) <= 200, len(LINE)
-    print(LINE)
-
+assert len(LINE) <= 200
 
 if __name__ == "__main__":
-    main()
+    print(LINE)
